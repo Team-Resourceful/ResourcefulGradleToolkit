@@ -1,7 +1,7 @@
 [versions]
 ktgradle = "2.0.0"
 loom = "1.19-SNAPSHOT"
-moddev = "2.0.140"
+moddev = "2.0.147"
 shadow = "9.3.1"
 
 [libraries]
