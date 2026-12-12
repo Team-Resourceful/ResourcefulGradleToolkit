@@ -22,11 +22,13 @@ neoForge {
         create("client") {
             client()
             ideName = "Minecraft Client - NeoForge"
+            systemProperty("terminal.ansi", "true")
         }
 
         create("server") {
             server()
             ideName = "Minecraft Server - NeoForge"
+            systemProperty("terminal.ansi", "true")
         }
     }
 
